@@ -1,17 +1,20 @@
-import { useState } from 'react'
+import React from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
-import './App.css'
-import UseEffectDemo from  './components/UseEffectDemo'
+import UseContextDemo from  './components/UseContextDemo'
+import LoginContextProvider from './context/LoginContextProvider'
+
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
-      < UseEffectDemo/>
-    </>
+    <LoginContextProvider>
+      <div>
+        < UseContextDemo />
+      </div>
+    </LoginContextProvider>
+    
   )
 }
 
